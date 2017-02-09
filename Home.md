@@ -5,4 +5,4 @@ These pages describe how I set up an Ethereum environment using [go-ethereum](ht
 
 Main topics:
 
-* [Docker](/ethereum/wiki/Docker)
+* [Docker](gkhays/ethereum/wiki/Docker)
